@@ -28,7 +28,7 @@ Project Workflow
 Files Included
 
 - "credit_wise.ipynb" – Main Jupyter Notebook
-- "loan_approval_data.xls" – Dataset
+- "loan_approval_data.csv" – Dataset
 
 How to Run
 
